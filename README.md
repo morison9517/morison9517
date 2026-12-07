@@ -37,11 +37,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=morison9517&theme=tokyonight" alt="profile summary" />
 </p>
  
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=morison9517&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=morison9517&theme=tokyonight" alt="Repos per language" />
-</p>
- 
 ## 📫 Contact
  
 - 🌐 Portfolio: <!-- ポートフォリオの URL を入れてください --> https://mrrn.com
