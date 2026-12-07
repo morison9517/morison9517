@@ -30,11 +30,6 @@
 ## 📊 GitHub Stats
  
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=morison9517&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=morison9517&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
- 
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=morison9517&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
  
@@ -42,14 +37,12 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=morison9517&theme=tokyonight" alt="profile summary" />
 </p>
  
-## 🏆 Trophies
- 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=morison9517&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="trophies" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=morison9517&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=morison9517&theme=tokyonight" alt="Repos per language" />
 </p>
  
 ## 📫 Contact
  
-- 🌐 Portfolio: <!-- ポートフォリオの URL を入れてください --> https://example.com
-- ✉️ Mail: <!-- 公開してよいメールアドレスを入れてください --> your-email@example.com
+- 🌐 Portfolio: <!-- ポートフォリオの URL を入れてください --> https://mrrn.com
  
