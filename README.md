@@ -1,23 +1,10 @@
 <h1 align="center">Hi there 👋 I'm morison9517</h1>
  
 <p align="center">
-  Go / Python / Java を中心に、Web バックエンドとインフラを学びながら作っています。<br>
-  いまは技術者向け SNS × ニュースアプリ <b>FocuStack</b> を開発中です。
-</p>
- 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=morison9517&color=blueviolet&style=flat-square&label=Profile+Views" alt="profile views" />
+  Go / Python を中心に、フルスタックにエンジニアリングを学んでいます。
 </p>
  
 ---
- 
-## 🙋 About Me
- 
-- 🔭 開発中: [FocuStack](https://github.com/morison9517/FocuStack) — 技術者専門の SNS × ニュースアプリ
-- 🌱 学習中: Go / Java / Python / Rust
-- 🧰 各フレームワークのテンプレートを整備中（Echo / Gin / Django / Flask / Laravel）
-- ☁️ 自作ポートフォリオは AWS 上の Ubuntu + Docker で運用中
-- 👥 チーム開発用の GitHub Organization を運営しています
  
 ## 💻 Tech Stack
  
