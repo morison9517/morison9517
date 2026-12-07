@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋 I'm morison9517</h1>
+<h1 align="center">Hi there 👋 I'm Kota Morito</h1>
  
 <p align="center">
   Go / Python を中心に、フルスタックにエンジニアリングを学んでいます。
