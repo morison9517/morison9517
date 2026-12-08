@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋 I'm Kota Morito</h1>
  
 <p align="center">
-  Go / Python を中心に、フルスタックにエンジニアリングを学んでいます。
+  Go / Python を中心に、フルスタックエンジニアを目指し学んでいます。
 </p>
  
 ---
