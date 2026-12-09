@@ -26,5 +26,5 @@
  
 ## 📫 Contact
  
-- 🌐 Portfolio: <!-- ポートフォリオの URL を入れてください --> https://mrrn.com
+- 🌐 Portfolio: <!-- ポートフォリオの URL を入れてください --> https://mrrn.jp
  
